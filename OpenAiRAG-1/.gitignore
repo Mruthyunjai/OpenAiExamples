@@ -1,0 +1,7 @@
+appsettings.json
+.vs
+*.nupkg
+*.suo
+*.log
+*.tmp
+packages
